@@ -98,6 +98,6 @@ The test repeats the same insert against a fresh database opened with the app ca
 
 ## 6 Demo video
 
-[Watch T1–T9 on the API 35 emulator (MP4, 35 seconds)](demo/Checkin_3_T1-T9.mp4). Espresso operated the running app. The recording is silent. The SQL diagnostic and its results are in Section 5.
+[Download the captioned Android demo (MP4, about 1½ minutes)](demo/Checkin_3_T1-T9.mp4?raw=true). The opening shows a fictional week of student spending in the app. At 0:07, the walkthrough switches to the fresh profile used for T1–T9. Captions explain each action alongside the original Espresso recording, with pauses to read the results. The video is silent. Section 5 covers the SQL diagnostic.
 
 In the first T4 run the test expected the blank-field message for `abc`. Espresso supplied the letters and the form correctly displayed “Enter a number such as 12.50.” The test now checks that message. A later attempt lost the foreground activity while navigating to Edit. The final run centered controls before tapping and allowed space for system bars. Both test groups passed on the fresh recording.

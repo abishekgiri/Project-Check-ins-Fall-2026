@@ -16,7 +16,7 @@ For the demo, create a new virtual phone in Device Manager. Use that phone throu
 
 ## T1–T9 demonstration
 
-[Play the recorded demonstration](demo/Checkin_3_T1-T9.mp4). The table below follows the same sequence.
+[Download the captioned demo (MP4, about 1½ minutes)](demo/Checkin_3_T1-T9.mp4?raw=true). It opens with a sample week of student purchases. The T1–T9 run starts at 0:07 and follows the table below.
 
 On a Mac, press Shift+Command+5 and record the emulator and Database Inspector together. Run the cases below in order.
 
