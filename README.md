@@ -16,7 +16,7 @@ For the demo, create a new virtual phone in Device Manager. Use that phone throu
 
 ## T1–T9 demonstration
 
-[Download the captioned demo (MP4, about 1½ minutes)](demo/Checkin_3_T1-T9.mp4?raw=true). It opens with a sample week of student purchases. The T1–T9 run starts at 0:07 and follows the table below.
+[Download the expense tracker screen recording (MP4, 1 min 5 sec)](demo/Checkin_3_Expense_Tracker.mp4?raw=true). The recording shows how to add a category and enter an expense. The table below lists the separate T1–T9 tests.
 
 On a Mac, press Shift+Command+5 and record the emulator and Database Inspector together. Run the cases below in order.
 
@@ -51,7 +51,7 @@ SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'Expense';
 SELECT name, sql FROM sqlite_master WHERE type = 'trigger' AND tbl_name = 'Expense';
 ```
 
-Explain that Room generated the foreign keys but no `CHECK` for a positive amount; the trigger enforces that rule for direct SQL writes. The isolated before/after evidence and exact results are in [Check-in 3](Abishek_Giri_CS665_Checkin_3.md#5-a-real-room-abstraction-roadblock). The [recorded emulator demonstration](demo/Checkin_3_T1-T9.mp4) shows the UI cases.
+Explain that Room generated the foreign keys but no `CHECK` for a positive amount; the trigger enforces that rule for direct SQL writes. The isolated before/after evidence and exact results are in [Check-in 3](Abishek_Giri_CS665_Checkin_3.md#5-a-real-room-abstraction-roadblock).
 
 After T9, run `SELECT category_name FROM Category;` and `SELECT merchant_name FROM Merchant;` to show that Food and Corner Cafe remain.
 
